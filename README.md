@@ -35,7 +35,7 @@ Este sistema Python é a parte final que conecta tudo, permitindo interagir com 
 ### 1. Clone o repositório
 
 ```bash
-git clone <url-do-repositorio>
+git clone
 cd tde3-bd
 ```
 
