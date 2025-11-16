@@ -1,0 +1,30 @@
+# Ambiente Virtual
+venv/
+env/
+ENV/
+
+# Arquivos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Arquivos de configuração com credenciais
+.env
+config.ini
+*.db
+*.sqlite
+# Descomente a linha abaixo se quiser ignorar config.py também
+# config.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
